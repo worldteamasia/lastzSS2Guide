@@ -1,0 +1,230 @@
+.guide-card {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(13, 20, 30, 0.5);
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(136, 187, 255, 0.1);
+}
+
+.card-icon {
+  font-size: 1.5rem;
+  background: rgba(136, 187, 255, 0.1);
+  padding: 8px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-header h2 {
+  font-size: 1.15rem;
+  color: #88bbff;
+  text-shadow: 0 0 10px rgba(136, 187, 255, 0.4);
+  font-weight: 700;
+  margin: 0;
+}
+
+.card-body {
+  padding: 24px;
+  font-size: 0.95rem;
+  color: #cfd8e3;
+  line-height: 1.6;
+}
+
+.spacer {
+  height: 16px;
+}
+
+.subheading {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  border-left: 3px solid #88bbff;
+  padding-left: 8px;
+}
+
+/* Info Boxes */
+.info-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin: 16px 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.danger-box {
+  background: rgba(220, 53, 69, 0.15);
+  border: 1px solid rgba(220, 53, 69, 0.3);
+  color: #ffb3b8;
+}
+
+.danger-box .box-icon {
+  color: #ff6b76;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.warning-box {
+  background: rgba(255, 193, 7, 0.15);
+  border: 1px solid rgba(255, 193, 7, 0.3);
+  color: #ffe8a1;
+}
+
+.warning-box .box-icon {
+  color: #ffcd39;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Highlighted numbers */
+.highlight-number {
+  font-weight: 800;
+  font-size: 1.05em;
+  text-shadow: 0 0 8px rgba(255,255,255,0.2);
+}
+
+.text-cyan { color: #5ce1e6; }
+.text-amber { color: #ffb703; }
+
+/* Item Tags */
+.item-tag {
+  display: inline-block;
+  background: rgba(136, 187, 255, 0.15);
+  border: 1px solid rgba(136, 187, 255, 0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px 6px 4px 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #aed0ff;
+}
+
+/* Mastery Flow Tags */
+.mastery-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(90deg, rgba(30, 60, 100, 0.6), rgba(30, 42, 56, 0));
+  border-left: 2px solid #5ce1e6;
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 4px;
+  font-weight: 600;
+}
+.tag-icon {
+  color: #5ce1e6;
+}
+
+/* Bullet list */
+.bullet-line {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.bullet-icon {
+  margin-right: 8px;
+  font-size: 0.85rem;
+  margin-top: 2px;
+}
+
+/* Fuel Stat Boxes (Custom Layout) */
+.fuel-stats-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.fuel-stat-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 12px;
+  border-radius: 16px;
+  background: rgba(10, 20, 30, 0.6);
+  text-align: center;
+}
+
+.outline-amber {
+  border: 1px solid rgba(255, 183, 3, 0.4);
+  box-shadow: inset 0 0 16px rgba(255, 183, 3, 0.1);
+}
+
+.outline-cyan {
+  border: 1px solid rgba(92, 225, 230, 0.4);
+  box-shadow: inset 0 0 16px rgba(92, 225, 230, 0.1);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: #a0aec0;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 2.2rem;
+  line-height: 1;
+  margin-bottom: 4px;
+  font-weight: 800;
+}
+
+.stat-unit {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  opacity: 0.7;
+}
+
+/* Flow layout for Mastery Card */
+.flow-layout .mastery-tag {
+  width: max-content;
+  max-width: 100%;
+}
+
+/* Ice Cave Open Days */
+.ice-cave-days {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  background: rgba(92, 225, 230, 0.08);
+  border: 1px solid rgba(92, 225, 230, 0.25);
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+.cave-cal-icon {
+  color: #5ce1e6;
+  flex-shrink: 0;
+}
+
+.cave-day-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cave-day-chip {
+  background: rgba(92, 225, 230, 0.15);
+  border: 1px solid rgba(92, 225, 230, 0.4);
+  color: #5ce1e6;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 4px 16px;
+  border-radius: 20px;
+}

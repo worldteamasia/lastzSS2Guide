@@ -1,0 +1,86 @@
+.language-selector {
+  position: relative;
+  z-index: 50;
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 15px;
+}
+
+.lang-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.lang-btn .flag {
+  font-size: 18px;
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  list-style: none;
+  min-width: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+  animation: slideDown 0.2s ease forwards;
+  transform-origin: top;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 16px;
+  background: transparent;
+  border: none;
+  color: #e2e8f0;
+  cursor: pointer;
+  text-align: left;
+  font-size: 15px;
+  transition: background 0.15s ease;
+}
+
+.lang-option:hover {
+  background: rgba(136, 187, 255, 0.15);
+}
+
+.lang-option.active {
+  background: rgba(136, 187, 255, 0.25);
+  color: #fff;
+  font-weight: 600;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: scaleY(0.9); }
+  to { opacity: 1; transform: scaleY(1); }
+}
+
+@media (max-width: 600px) {
+  .desktop-only {
+    display: none;
+  }
+  .lang-btn {
+    padding: 8px 12px;
+  }
+}
